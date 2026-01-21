@@ -1,0 +1,28 @@
+[manifest]
+version = "1.0.0"
+dump_lua = true
+priority = 0
+
+# Add lunar colors and rarity name to globals
+[[patches]]
+[patches.pattern]
+target = "globals.lua"
+pattern = "FILTER = HEX('ff9a00'),"
+position = "after"
+payload = '''
+TEST_LUNAR = HEX('b366ff'),
+'''
+match_indent = true
+
+[[patches]]
+[patches.pattern]
+target = "globals.lua"
+pattern = "text = 'True upgraded c',"
+position = "after"
+payload = '''
+},
+k_test_lunar = {
+    text = "Lunar",
+    colour = "TEST_LUNAR",
+'''
+match_indent = true

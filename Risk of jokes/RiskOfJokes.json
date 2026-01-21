@@ -1,0 +1,13 @@
+{
+    "id": "RoJ",
+    "name": "Petrichor V",
+    "author": ["someone23832"],
+    "description": "Adds content inspired by Risk of Rain 2 to balatro",
+    "prefix": "roj",
+    "main_file": "RiskOfJokes.lua",
+    "badge_colour": "0000ff",
+    "dependencies": [
+        "Steamodded (>=1.0.0~ALPHA-1225a)"
+    ],
+    "version": "1.0.0"
+}
